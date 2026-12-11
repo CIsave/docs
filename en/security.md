@@ -36,4 +36,4 @@ Automated detection stops cryptocurrency mining and other abuse, which keeps the
 
 ## Reporting a vulnerability
 
-Please email security@cisave.com. We respond quickly and appreciate responsible disclosure.
+Please email support@cisave.com. We respond quickly and appreciate responsible disclosure.

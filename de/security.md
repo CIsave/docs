@@ -36,4 +36,4 @@ Eine automatische Erkennung stoppt Kryptomining und anderen Missbrauch – so bl
 
 ## Sicherheitslücke melden
 
-Bitte schreib an security@cisave.com. Wir reagieren schnell und schätzen eine verantwortungsvolle Offenlegung.
+Bitte schreib an support@cisave.com. Wir reagieren schnell und schätzen eine verantwortungsvolle Offenlegung.

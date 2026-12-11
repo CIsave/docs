@@ -36,4 +36,4 @@ La detección automática detiene la minería de criptomonedas y otros abusos, l
 
 ## Reportar una vulnerabilidad
 
-Escríbenos a security@cisave.com. Respondemos rápido y agradecemos la divulgación responsable.
+Escríbenos a support@cisave.com. Respondemos rápido y agradecemos la divulgación responsable.
