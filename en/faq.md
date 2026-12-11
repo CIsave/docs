@@ -1,7 +1,7 @@
 # FAQ
 
 **How much can I save?**
-CIsave runners cost a fraction of GitHub-hosted runner prices, are billed per second instead of per rounded minute, and ARM64 runners save another ~20%. Use the calculator on https://cisave.com or the A2A `estimate_cost` skill ([A2A](a2a.md)) with your own numbers.
+CIsave runners cost a fraction of GitHub-hosted runner prices, are billed per second instead of per rounded minute, and ARM64 runners save another ~10%. Use the calculator on https://cisave.com or the A2A `estimate_cost` skill ([A2A](a2a.md)) with your own numbers.
 
 **Do I need a credit card to start?**
 No. Verify your email and link GitHub to get 1,500 free minutes every month. See [Billing](billing.md).

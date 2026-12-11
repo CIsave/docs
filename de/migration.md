@@ -11,7 +11,7 @@ runs-on: ubuntu-latest
 # After (x86_64, 4 vCPU)
 runs-on: cisave-4vcpu-ubuntu-2404
 
-# Or ARM64 for an extra ~20% savings
+# Or ARM64 for an extra ~10% savings
 runs-on: cisave-4vcpu-arm64-ubuntu-2404
 ```
 

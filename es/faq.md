@@ -1,7 +1,7 @@
 # Preguntas frecuentes
 
 **¿Cuánto puedo ahorrar?**
-Los runners de CIsave cuestan una fracción del precio de los runners alojados en GitHub, se facturan por segundo en lugar de redondear al minuto, y los runners ARM64 ahorran otro ~20%. Usa la calculadora de https://cisave.com o la skill `estimate_cost` de A2A ([A2A](a2a.md)) con tus propios números.
+Los runners de CIsave cuestan una fracción del precio de los runners alojados en GitHub, se facturan por segundo en lugar de redondear al minuto, y los runners ARM64 ahorran otro ~10%. Usa la calculadora de https://cisave.com o la skill `estimate_cost` de A2A ([A2A](a2a.md)) con tus propios números.
 
 **¿Necesito una tarjeta de crédito para empezar?**
 No. Verifica tu correo y vincula GitHub para obtener 1,500 minutos gratis cada mes. Consulta [Facturación](billing.md).

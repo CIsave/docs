@@ -1,7 +1,7 @@
 # 常见问题
 
 **能省多少钱？**
-CIsave Runner 的价格只有 GitHub 托管 Runner 的一小部分，按秒计费而非按分钟取整，ARM64 Runner 还能再省约 20%。可以在 https://cisave.com 上的计算器，或通过 A2A 的 `estimate_cost` 技能（[A2A](a2a.md)）代入你自己的数据测算。
+CIsave Runner 的价格只有 GitHub 托管 Runner 的一小部分，按秒计费而非按分钟取整，ARM64 Runner 还能再省约 10%。可以在 https://cisave.com 上的计算器，或通过 A2A 的 `estimate_cost` 技能（[A2A](a2a.md)）代入你自己的数据测算。
 
 **开始使用需要绑定信用卡吗？**
 不需要。验证邮箱并关联 GitHub，即可每月获得 1,500 分钟免费额度。参见 [账单与计费](billing.md)。

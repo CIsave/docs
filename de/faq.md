@@ -1,7 +1,7 @@
 # FAQ
 
 **Wie viel kann ich sparen?**
-CIsave-Runner kosten nur einen Bruchteil der GitHub-gehosteten Runner, werden sekundengenau statt nach aufgerundeten Minuten abgerechnet, und ARM64-Runner sparen noch einmal rund 20 %. Rechne mit deinen eigenen Zahlen im Rechner auf https://cisave.com oder mit dem A2A-Skill `estimate_cost` ([A2A](a2a.md)).
+CIsave-Runner kosten nur einen Bruchteil der GitHub-gehosteten Runner, werden sekundengenau statt nach aufgerundeten Minuten abgerechnet, und ARM64-Runner sparen noch einmal rund 10 %. Rechne mit deinen eigenen Zahlen im Rechner auf https://cisave.com oder mit dem A2A-Skill `estimate_cost` ([A2A](a2a.md)).
 
 **Brauche ich zum Start eine Kreditkarte?**
 Nein. Verifiziere deine E-Mail-Adresse und verknüpfe GitHub – dann bekommst du jeden Monat 1.500 Freiminuten. Siehe [Abrechnung](billing.md).
